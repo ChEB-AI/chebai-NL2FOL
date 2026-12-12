@@ -4,8 +4,8 @@ AI workflow for natural language to First-Order Logic (FOL) translation for ChEB
 
 
 ## Publication
-A paper with experiments based on this repository is available on arxiv:
-> (todo)
+A paper with experiments based on this repository is available on arxiv: https://arxiv.org/abs/2612.15625
+
 
 
 **Abstract:**
